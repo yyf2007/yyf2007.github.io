@@ -13,7 +13,6 @@
     <body>
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
             <div class="container-fluid">
-                <a class="navbar-brand" href="#">Navigation</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
@@ -27,111 +26,163 @@
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Other links</a>
+                            <a class="nav-link active" aria-current="page" href="#">Resources</a>
                         </li>
                     </ul>
                 </div>
             </div>
         </nav>
-        <div class="row justify-content-center text-center">
-            <h2>Categories:</h2>
-        </div>
-        <div class="row d-flex justify-content-center px-2">
-            <div class="col p-2">
-                <div class="card text-center">
-                    <div class="card-header">
-                        Study Resources
+        <main class="container py-4">
+            <section aria-labelledby="categories-heading">
+                <h2 id="categories-heading" class="text-center mb-3">Categories</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3">
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-header">Cybersecurity</div>
+                            <div class="card-body">
+                                <a href="#cybersecurity" class="btn btn-primary">Jump</a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="card-body">
-                        <a href="#study-resources" class="btn btn-primary">Jump</a>
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-header">Informatics</div>
+                            <div class="card-body">
+                                <a href="#informatics" class="btn btn-primary">Jump</a>
+                            </div>
+                        </div>
                     </div>
-                </div>
-            </div>
-            <div class="col p-2">
-                <div class="card text-center">
-                    <div class="card-header">
-                        Miscellaneous
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-header">AI/ML</div>
+                            <div class="card-body">
+                                <a href="#ai-ml" class="btn btn-primary">Jump</a>
+                            </div>
+                        </div>
                     </div>
-                    <div class="card-body">
-                        <a href="#misc" class="btn btn-primary">Jump</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div id="study-resources">
-            <div class="text-center justify-content-center row">
-                <h2>Study Resources</h2>
-            </div>
-            <div class="row">
-                <div class="col">
-                    <div class="card text-center">
-                        <div class="card-title">Shahzeb Google Drive</div>
-                        <div class="card-text">
-                            <a href="https://drive.google.com/drive/folders/1mg5H3Cki3W3xNHv8vBoMJpQe_VT-8aaq" class="btn btn-primary btn-sm">Go</a>
-                        </div>      
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card text-center">
-                        <div class="card-title">Ed Chem Notes</div>
-                        <div class="card-text">
-                            <a href="https://drive.google.com/drive/folders/1hUdsycVhgg2WoMVz_l3rDcnLYiCOcbsA" class="btn btn-primary btn-sm">Go</a>
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-header">Game Modding</div>
+                            <div class="card-body">
+                                <a href="#game-modding" class="btn btn-primary">Jump</a>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="col">
-                    <div class="card text-center">
-                        <div class="card-title">TBD</div>
-                        <div class="card-text">
-                            <a href="#" class="btn btn-primary btn-sm">?</a>
+            </section>
+
+            <section id="cybersecurity" class="mt-5" aria-labelledby="cybersecurity-heading">
+                <h2 id="cybersecurity-heading" class="text-center mb-3">Cybersecurity</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">CyLab Security Academy</h3>
+                                <a href="https://learn.cylabacademy.org" class="btn btn-primary btn-sm">Go</a>
+                            </div>
                         </div>
                     </div>
-                </div>        
-            </div>
-        </div>
-        <div id="misc">
-            <div class="text-center justify-content-center">
-                <h2>Miscellaneous</h2>
-            </div>
-            <div class="row">
-                <div class="col">
-                    <div class="card text-center">
-                        <div class="card-title">Web Security Academy</div>
-                        <div class="card-text"><a href="https://portswigger.net/web-security/all-topics" class="btn btn-primary btn-sm">Go</a></div>
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Web Security Academy</h3>
+                                <a href="https://portswigger.net/web-security/all-topics" class="btn btn-primary btn-sm">Go</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="col">
-                    <div class="card text-center">
-                        <div class="card-title">IONOS</div>
-                        <div class="card-text"><a href="https://my.ionos.com" class="btn btn-primary btn-sm">Go</a></div>
+            </section>
+
+            <section id="informatics" class="mt-5" aria-labelledby="informatics-heading">
+                <h2 id="informatics-heading" class="text-center mb-3">Informatics</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Leetcode</h3>
+                                <a href="https://leetcode.com" class="btn btn-primary btn-sm">Go</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Striver A2Z DSA Course</h3>
+                                <a href="https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2" class="btn btn-primary btn-sm">Go</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">cp-algorithms</h3>
+                                <a href="https://cp-algorithms.com/" class="btn btn-primary btn-sm">Go</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Labuladong Algo Notes</h3>
+                                <a href="https://labuladong.online/en/" class="btn btn-primary btn-sm">Go</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="col">
-                    <div class="card text-center">
-                        <div class="card-title">Render</div>
-                        <div class="card-text"><a href="https://dashboard.render.com" class="btn btn-primary btn-sm">Go</a></div>
+            </section>
+
+            <section id="ai-ml" class="mt-5" aria-labelledby="ai-ml-heading">
+                <h2 id="ai-ml-heading" class="text-center mb-3">AI/ML</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Hugging Face Learn</h3>
+                                <a href="https://huggingface.co/learn" class="btn btn-primary btn-sm">Go</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Google Machine Learning Crash Course</h3>
+                                <a href="https://developers.google.com/machine-learning/crash-course" class="btn btn-primary btn-sm">Go</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Microsoft Learn Student Hub</h3>
+                                <a href="https://learn.microsoft.com/en-us/training/student-hub" class="btn btn-primary btn-sm">Go</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">GeeksforGeeks AI, ML, and Data Science Tutorial</h3>
+                                <a href="https://www.geeksforgeeks.org/machine-learning/ai-ml-and-data-science-tutorial-learn-ai-ml-and-data-science/" class="btn btn-primary btn-sm">Go</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="col">
-                    <div class="card text-center">
-                        <div class="card-title">Github</div>
-                        <div class="card-text"><a href="https://github.com" class="btn btn-primary btn-sm">Go</a></div>
+            </section>
+
+            <section id="game-modding" class="mt-5" aria-labelledby="game-modding-heading">
+                <h2 id="game-modding-heading" class="text-center mb-3">Game Modding</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+                    <div class="col">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Bedrock Wiki</h3>
+                                <a href="https://bedrock.dev" class="btn btn-primary btn-sm">Go</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="col">
-                    <div class="card text-center">
-                        <div class="card-title">Leetcode Explore Cards</div>
-                        <div class="card-text"><a href="https://leetcode.com/explore/learn/" class="btn btn-primary btn-sm">Go</a></div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card text-center">
-                        <div class="card-title">Striver A2Z DSA Course</div>
-                        <div class="card-text"><a href="https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2" class="btn btn-primary btn-sm">Go</a></div>
-                    </div>
-                </div>
-            </div>
-        </div>
+            </section>
+        </main>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
     </body>
 </html>
